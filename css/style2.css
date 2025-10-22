@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    height: 16vh;
+    display: flex;
+    background-color: #AC3636;
+    color: white;
+    align-items: center;
+    justify-content: space-around;
+    gap: 100px;
+}
+.title{
+    text-align: center;
+    display: flex;
+    gap: 20px;
+    font-size: 60px;
+}
+.title a{
+     color: white;
+    text-decoration: none;
+}
+.nav a, .footer-box a{
+    text-decoration: none;
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+.nav{
+    display: flex;
+    gap: 40px;
+    flex-direction: row;
+}
+.login{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.login a{
+    text-decoration: none;
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
